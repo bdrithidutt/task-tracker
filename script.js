@@ -31,3 +31,8 @@ function addTask() {
 
     input.value = "";
 }
+function updateTaskCount() {
+    const count = document.querySelectorAll("#taskList li").length;
+    document.getElementById("taskCount").textContent =
+        "Total tasks: " + count;
+}
